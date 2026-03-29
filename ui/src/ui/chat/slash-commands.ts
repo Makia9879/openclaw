@@ -56,7 +56,6 @@ const LOCAL_COMMANDS = new Set([
   "new",
   "reset",
   "stop",
-  "compact",
   "focus",
   "model",
   "think",
